@@ -1,0 +1,543 @@
+{
+ "about": "Output of corpus_report.py --half report --json on the SlopBench corpus, 2026-12-29. Detectors were tuned on the other half.",
+ "corpus": "https://github.com/pablocaeg/sloptotal/tree/HEAD/tests/eval/slopbench/corpus",
+ "half": "report",
+ "strength": "light",
+ "texts": {
+  "human": 812,
+  "ai": 812
+ },
+ "any_finding": {
+  "human": 29.56,
+  "ai": 68.35
+ },
+ "any_ban": {
+  "human": 3.82,
+  "ai": 20.32
+ },
+ "any_except_house_style": {
+  "human": 22.04,
+  "ai": 57.88
+ },
+ "rules": {
+  "ai-vocabulary": {
+   "verdict": "limit",
+   "human_pct": 0.74,
+   "ai_pct": 4.43
+  },
+  "not-x-but-y": {
+   "verdict": "limit",
+   "human_pct": 0.62,
+   "ai_pct": 4.8
+  },
+  "uniform-sentence-length": {
+   "verdict": "limit",
+   "human_pct": 4.31,
+   "ai_pct": 22.91
+  },
+  "one-line-closer": {
+   "verdict": "limit",
+   "human_pct": 0.0,
+   "ai_pct": 0.0
+  },
+  "formal-transitions": {
+   "verdict": "limit",
+   "human_pct": 0.86,
+   "ai_pct": 1.11
+  },
+  "summary-ending": {
+   "verdict": "ban",
+   "human_pct": 1.48,
+   "ai_pct": 8.25
+  },
+  "stock-era-opener": {
+   "verdict": "limit",
+   "human_pct": 0.0,
+   "ai_pct": 0.12
+  },
+  "chatbot-residue": {
+   "verdict": "ban",
+   "human_pct": 0.0,
+   "ai_pct": 0.0
+  },
+  "bold-label-list": {
+   "verdict": "limit",
+   "human_pct": 0.0,
+   "ai_pct": 0.0
+  },
+  "promotional-language": {
+   "verdict": "limit",
+   "human_pct": 0.12,
+   "ai_pct": 0.62
+  },
+  "doc-narration": {
+   "verdict": "limit",
+   "human_pct": 0.0,
+   "ai_pct": 0.0
+  },
+  "decorative-metaphor": {
+   "verdict": "limit",
+   "human_pct": 0.0,
+   "ai_pct": 0.12
+  },
+  "ing-tail": {
+   "verdict": "limit",
+   "human_pct": 1.48,
+   "ai_pct": 10.47
+  },
+  "inflated-significance": {
+   "verdict": "ban",
+   "human_pct": 0.12,
+   "ai_pct": 4.56
+  },
+  "stacked-hedges": {
+   "verdict": "limit",
+   "human_pct": 0.0,
+   "ai_pct": 0.0
+  },
+  "title-case": {
+   "verdict": "limit",
+   "human_pct": 0.0,
+   "ai_pct": 0.0
+  },
+  "title-tagline": {
+   "verdict": "limit",
+   "human_pct": 0.0,
+   "ai_pct": 0.0
+  },
+  "sycophancy": {
+   "verdict": "ban",
+   "human_pct": 0.12,
+   "ai_pct": 0.0
+  },
+  "rather-than-contrast": {
+   "verdict": "limit",
+   "human_pct": 0.74,
+   "ai_pct": 3.57
+  },
+  "dramatic-reveal": {
+   "verdict": "ban",
+   "human_pct": 0.25,
+   "ai_pct": 0.12
+  },
+  "false-balance": {
+   "verdict": "limit",
+   "human_pct": 0.0,
+   "ai_pct": 0.25
+  },
+  "bullets-overuse": {
+   "verdict": "limit",
+   "human_pct": 0.0,
+   "ai_pct": 0.0
+  },
+  "false-audience-range": {
+   "verdict": "limit",
+   "human_pct": 0.0,
+   "ai_pct": 0.0
+  },
+  "vague-attribution": {
+   "verdict": "ban",
+   "human_pct": 0.86,
+   "ai_pct": 5.79
+  },
+  "dramatic-fragments": {
+   "verdict": "limit",
+   "human_pct": 0.86,
+   "ai_pct": 0.25
+  },
+  "emoji-decoration": {
+   "verdict": "ban",
+   "human_pct": 0.0,
+   "ai_pct": 0.0
+  },
+  "lets-dive-in": {
+   "verdict": "limit",
+   "human_pct": 0.0,
+   "ai_pct": 0.0
+  },
+  "false-range": {
+   "verdict": "limit",
+   "human_pct": 0.37,
+   "ai_pct": 0.0
+  },
+  "nominalisation": {
+   "verdict": "limit",
+   "human_pct": 0.0,
+   "ai_pct": 0.0
+  },
+  "throat-clearing": {
+   "verdict": "limit",
+   "human_pct": 0.0,
+   "ai_pct": 0.0
+  },
+  "reader-steering": {
+   "verdict": "limit",
+   "human_pct": 0.0,
+   "ai_pct": 0.0
+  },
+  "copula-avoidance": {
+   "verdict": "ban",
+   "human_pct": 0.37,
+   "ai_pct": 2.83
+  },
+  "false-agency": {
+   "verdict": "limit",
+   "human_pct": 0.0,
+   "ai_pct": 0.0
+  },
+  "cutoff-disclaimer": {
+   "verdict": "ban",
+   "human_pct": 0.0,
+   "ai_pct": 0.0
+  },
+  "list-announcements": {
+   "verdict": "limit",
+   "human_pct": 0.12,
+   "ai_pct": 0.0
+  },
+  "narrated-candor": {
+   "verdict": "limit",
+   "human_pct": 0.0,
+   "ai_pct": 0.12
+  },
+  "treadmill": {
+   "verdict": "limit",
+   "human_pct": 0.0,
+   "ai_pct": 0.0
+  },
+  "colon-reveal": {
+   "verdict": "limit",
+   "human_pct": 0.0,
+   "ai_pct": 0.0
+  },
+  "aphorism": {
+   "verdict": "limit",
+   "human_pct": 0.0,
+   "ai_pct": 0.0
+  },
+  "cliche": {
+   "verdict": "limit",
+   "human_pct": 0.0,
+   "ai_pct": 0.12
+  },
+  "colon-clause": {
+   "verdict": "limit",
+   "human_pct": 0.25,
+   "ai_pct": 0.0
+  },
+  "negative-listing": {
+   "verdict": "limit",
+   "human_pct": 0.0,
+   "ai_pct": 0.0
+  },
+  "business-jargon": {
+   "verdict": "limit",
+   "human_pct": 0.12,
+   "ai_pct": 0.0
+  },
+  "generic-future-ending": {
+   "verdict": "ban",
+   "human_pct": 0.0,
+   "ai_pct": 0.0
+  },
+  "placeholder-left": {
+   "verdict": "ban",
+   "human_pct": 0.0,
+   "ai_pct": 0.12
+  },
+  "decorative-headings": {
+   "verdict": "limit",
+   "human_pct": 0.0,
+   "ai_pct": 0.0
+  },
+  "emphasis-crutch": {
+   "verdict": "limit",
+   "human_pct": 0.0,
+   "ai_pct": 0.0
+  },
+  "hashtag-pile": {
+   "verdict": "limit",
+   "human_pct": 0.0,
+   "ai_pct": 0.0
+  },
+  "uniform-paragraphs": {
+   "verdict": "limit",
+   "human_pct": 0.12,
+   "ai_pct": 2.59
+  },
+  "formulaic-challenges": {
+   "verdict": "ban",
+   "human_pct": 0.12,
+   "ai_pct": 1.6
+  },
+  "imagine-world": {
+   "verdict": "limit",
+   "human_pct": 0.12,
+   "ai_pct": 0.0
+  },
+  "markup-leak": {
+   "verdict": "ban",
+   "human_pct": 0.0,
+   "ai_pct": 0.0
+  },
+  "rhetorical-questions": {
+   "verdict": "limit",
+   "human_pct": 0.12,
+   "ai_pct": 0.0
+  },
+  "template-headings": {
+   "verdict": "limit",
+   "human_pct": 0.0,
+   "ai_pct": 0.0
+  },
+  "horizontal-rules": {
+   "verdict": "limit",
+   "human_pct": 0.12,
+   "ai_pct": 0.0
+  },
+  "stated-lesson": {
+   "verdict": "limit",
+   "human_pct": 0.37,
+   "ai_pct": 2.09
+  },
+  "faux-insight": {
+   "verdict": "limit",
+   "human_pct": 0.0,
+   "ai_pct": 0.0
+  },
+  "listicle-in-prose": {
+   "verdict": "limit",
+   "human_pct": 0.37,
+   "ai_pct": 1.97
+  },
+  "urgency-inflation": {
+   "verdict": "limit",
+   "human_pct": 0.0,
+   "ai_pct": 0.12
+  },
+  "magic-adverbs": {
+   "verdict": "limit",
+   "human_pct": 0.49,
+   "ai_pct": 0.37
+  },
+  "straw-man": {
+   "verdict": "limit",
+   "human_pct": 0.0,
+   "ai_pct": 0.0
+  },
+  "tiny-sections": {
+   "verdict": "limit",
+   "human_pct": 0.0,
+   "ai_pct": 0.0
+  },
+  "analogy": {
+   "verdict": "limit",
+   "human_pct": 0.0,
+   "ai_pct": 0.12
+  },
+  "reasoning-residue": {
+   "verdict": "ban",
+   "human_pct": 0.0,
+   "ai_pct": 0.0
+  },
+  "unicode-decoration": {
+   "verdict": "limit",
+   "human_pct": 0.0,
+   "ai_pct": 0.25
+  },
+  "vague-declaratives": {
+   "verdict": "limit",
+   "human_pct": 0.0,
+   "ai_pct": 0.0
+  },
+  "hidden-characters": {
+   "verdict": "ban",
+   "human_pct": 0.25,
+   "ai_pct": 0.12
+  },
+  "mirror-phrases": {
+   "verdict": "limit",
+   "human_pct": 0.0,
+   "ai_pct": 0.0
+  },
+  "old-way-new-way": {
+   "verdict": "limit",
+   "human_pct": 0.0,
+   "ai_pct": 0.0
+  },
+  "one-line-paragraphs": {
+   "verdict": "limit",
+   "human_pct": 0.86,
+   "ai_pct": 0.0
+  },
+  "process-narration": {
+   "verdict": "limit",
+   "human_pct": 0.0,
+   "ai_pct": 0.12
+  },
+  "rating-words": {
+   "verdict": "limit",
+   "human_pct": 0.12,
+   "ai_pct": 2.96
+  },
+  "social-announce": {
+   "verdict": "limit",
+   "human_pct": 0.0,
+   "ai_pct": 0.0
+  },
+  "social-proof": {
+   "verdict": "limit",
+   "human_pct": 0.0,
+   "ai_pct": 0.0
+  },
+  "tech-metaphor-nouns": {
+   "verdict": "limit",
+   "human_pct": 0.0,
+   "ai_pct": 0.0
+  },
+  "em-dash": {
+   "verdict": "ban",
+   "human_pct": 9.61,
+   "ai_pct": 23.52
+  },
+  "triad": {
+   "verdict": "limit",
+   "human_pct": 1.97,
+   "ai_pct": 16.01
+  },
+  "adverbs-intensifiers": {
+   "verdict": "limit",
+   "human_pct": 0.86,
+   "ai_pct": 0.62
+  },
+  "repeated-passive": {
+   "verdict": "limit",
+   "human_pct": 1.97,
+   "ai_pct": 0.74
+  },
+  "lazy-extremes": {
+   "verdict": "limit",
+   "human_pct": 0.37,
+   "ai_pct": 0.12
+  },
+  "wordy-constructions": {
+   "verdict": "limit",
+   "human_pct": 1.23,
+   "ai_pct": 0.12
+  },
+  "authority-tropes": {
+   "verdict": "limit",
+   "human_pct": 0.0,
+   "ai_pct": 0.0
+  },
+  "vague-association": {
+   "verdict": "limit",
+   "human_pct": 0.49,
+   "ai_pct": 0.86
+  },
+  "canned-notability": {
+   "verdict": "limit",
+   "human_pct": 0.0,
+   "ai_pct": 0.0
+  },
+  "heading-echo": {
+   "verdict": "limit",
+   "human_pct": 0.0,
+   "ai_pct": 0.0
+  },
+  "resonate-align": {
+   "verdict": "limit",
+   "human_pct": 0.0,
+   "ai_pct": 0.25
+  },
+  "email-pleasantries": {
+   "verdict": "limit",
+   "human_pct": 0.12,
+   "ai_pct": 0.0
+  },
+  "figurative-verbs": {
+   "verdict": "limit",
+   "human_pct": 0.0,
+   "ai_pct": 0.0
+  },
+  "no-tradeoff-promise": {
+   "verdict": "ban",
+   "human_pct": 0.25,
+   "ai_pct": 0.86
+  },
+  "by-gerund-opener": {
+   "verdict": "limit",
+   "human_pct": 0.0,
+   "ai_pct": 0.74
+  },
+  "contrarian-hook": {
+   "verdict": "limit",
+   "human_pct": 0.0,
+   "ai_pct": 0.0
+  },
+  "fake-casual": {
+   "verdict": "limit",
+   "human_pct": 0.25,
+   "ai_pct": 0.0
+  },
+  "helps-you-to": {
+   "verdict": "limit",
+   "human_pct": 1.48,
+   "ai_pct": 2.34
+  },
+  "prompt-echo": {
+   "verdict": "limit",
+   "human_pct": 0.0,
+   "ai_pct": 0.0
+  },
+  "utm-leak": {
+   "verdict": "ban",
+   "human_pct": 0.0,
+   "ai_pct": 0.0
+  },
+  "fractal-summary": {
+   "verdict": "limit",
+   "human_pct": 0.0,
+   "ai_pct": 0.0
+  },
+  "institutional-voice": {
+   "verdict": "limit",
+   "human_pct": 0.0,
+   "ai_pct": 0.0
+  },
+  "pseudo-cleft": {
+   "verdict": "limit",
+   "human_pct": 0.0,
+   "ai_pct": 0.0
+  },
+  "paired-coordination": {
+   "verdict": "limit",
+   "human_pct": 0.25,
+   "ai_pct": 0.12
+  },
+  "real-genuine-inflation": {
+   "verdict": "limit",
+   "human_pct": 0.0,
+   "ai_pct": 0.25
+  }
+ },
+ "full_strength": {
+  "any_finding": {
+   "human": 30.91,
+   "ai": 68.84
+  },
+  "any_except_house_style": {
+   "human": 24.01,
+   "ai": 58.62
+  },
+  "any_ban": {
+   "human": 3.82,
+   "ai": 20.32
+  },
+  "triad": {
+   "verdict": "limit",
+   "human_pct": 5.67,
+   "ai_pct": 18.23
+  }
+ }
+}
